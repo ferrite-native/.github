@@ -20,7 +20,7 @@
 
 | Repository | License | Purpose | Quickstart |
 | :--- | :---: | :--- | :--- |
-| **[`@ferrite/detox-ipc`](https://github.com/ferrite-native/detox-ipc-eval)** | Commercial (`15-min` eval) | `<= 30 Hz` IPC stream coalescer, off-thread SQLite WAL CAS queue & bounded Git-worktree symbol scanner (`2,059 ms -> 7.19 ms p99`, `0` orphan PIDs) | `npm i github:ferrite-native/detox-ipc-eval && npx detox-ipc-bench --preset all` |
+| **[`@ferrite/detox-ipc`](https://github.com/ferrite-native/detox-ipc-eval)** | Commercial (`15-min` eval) | `<= 30 Hz` IPC stream coalescer, off-thread SQLite WAL CAS queue & bounded Git-worktree symbol scanner (`205.5 ms -> 0.94 ms` event-loop lag `p99`, `205x-214x` less main-thread blocking, `0.00%` idle CPU, `0` orphan PIDs) | `npm i github:ferrite-native/detox-ipc-eval && npx detox-ipc-bench --preset all` |
 | **[`electron-jank-audit`](https://github.com/ferrite-native/electron-jank-audit)** | **MIT (Free OSS)** | Zero-dependency static analyzer scanning Electron & VS Code repos in `< 100 ms` for IPC floods, main-thread `better-sqlite3`/`*Sync` calls & orphan spawns | `npx github:ferrite-native/electron-jank-audit ./your-app` |
 
 - **Product & Interactive ROI Calculator:** [ferrite-native.github.io/detox-ipc-eval](https://ferrite-native.github.io/detox-ipc-eval/)
