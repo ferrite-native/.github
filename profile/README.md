@@ -2,14 +2,14 @@
 
 **Zero-telemetry, ABI-stable native Rust systems runtimes & open-source diagnostics for Electron, Code-OSS, VS Code extensions, and local-first AI workstations.**
 
-[![3-OS Benchmarks & Zero-Socket Audit](https://github.com/ferrite-native/detox-ipc-eval/actions/workflows/verify-binaries.yml/badge.svg)](https://github.com/ferrite-native/detox-ipc-eval/actions/workflows/verify-binaries.yml)
+[![5-Arch Benchmarks & Zero-Socket Audit](https://github.com/ferrite-native/detox-ipc-eval/actions/workflows/verify-binaries.yml/badge.svg)](https://github.com/ferrite-native/detox-ipc-eval/actions/workflows/verify-binaries.yml)
 [![jank-audit CI](https://github.com/ferrite-native/electron-jank-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/ferrite-native/electron-jank-audit/actions/workflows/ci.yml)
 
 ---
 
 ### Engineering Standards Across Every Ferrite Native Binary
 
-- **Zero Network Imports (CI-Verified):** Every `.node` release binary is audited on GitHub Actions across Windows x64, macOS ARM64, and Linux x64 to guarantee **zero** OS socket, HTTP, TLS, or DNS imports (`ws2_32`, `winhttp`, `libcurl`, `getaddrinfo`). Air-gapped enterprise ready.
+- **Zero Network Imports (CI-Verified):** Every `.node` release binary is audited on GitHub Actions across Windows x64, macOS Apple Silicon + Intel, and Linux x64 + ARM64 to guarantee **zero** OS socket, HTTP, TLS, or DNS imports (`ws2_32`, `winhttp`, `libcurl`, `getaddrinfo`). Air-gapped enterprise ready.
 - **Zero `electron-rebuild` (ABI-Stable Node-API):** Compiled against stable N-API C-ABI with bundled C dependencies—one prebuilt binary runs across **Node.js 18–24+** and **Electron 28–45+** without C++ build tools or `NODE_MODULE_VERSION` mismatches.
 - **Pure Offline Ed25519 Licensing:** Sub-`50 us` in-memory cryptographic verification with zero license servers or phone-home checks.
 - **Kernel-Enforced Process Hygiene:** Win32 Job Objects (`JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE`) and Unix `PGID` confinement verified across randomized cancellation torture suites (`0` orphan child PIDs).
